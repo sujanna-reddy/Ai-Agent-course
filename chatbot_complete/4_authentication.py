@@ -49,7 +49,7 @@ def auth_callback(username: str, password: str):
         os.getenv("CHAINLIT_PASSWORD"),
     ):
         return cl.User(
-            identifier="Student",
+            identifier="user",
             metadata={"role": "student", "provider": "credentials"},
         )
     else:
